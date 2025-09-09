@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://aimate.com/sitemap.xml
+
+# Disallow admin and private areas
+Disallow: /api/
+Disallow: /dashboard/admin/
+Disallow: /_next/
+Disallow: /private/
+
+# Allow important pages
+Allow: /
+Allow: /about
+Allow: /services
+Allow: /contact
+Allow: /dashboard
+Allow: /privacy
+Allow: /terms
+
+# Crawl delay
+Crawl-delay: 1
